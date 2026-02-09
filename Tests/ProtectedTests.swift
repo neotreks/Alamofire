@@ -23,7 +23,7 @@
 //
 
 @testable
-import Alamofire
+import ATAlamofire
 
 import XCTest
 

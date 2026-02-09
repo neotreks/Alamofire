@@ -24,7 +24,7 @@
 
 #if canImport(Combine)
 
-import Alamofire
+import ATAlamofire
 import Combine
 import XCTest
 

@@ -25,5 +25,7 @@ Pod::Spec.new do |s|
 
   s.frameworks = 'CFNetwork'
 
-  s.resource_bundles = {'Alamofire' => ['Source/PrivacyInfo.xcprivacy']}
+  s.module_name = 'ATAlamofire'
+
+  s.resource_bundles = {'ATAlamofire' => ['Source/PrivacyInfo.xcprivacy']}
 end

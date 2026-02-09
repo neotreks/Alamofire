@@ -24,7 +24,7 @@
 
 #if canImport(_Concurrency)
 
-import Alamofire
+import ATAlamofire
 import XCTest
 
 @available(macOS 10.15, iOS 13, tvOS 13, watchOS 6, *)
@@ -760,7 +760,7 @@ final class UploadConcurrencyTests: BaseTestCase {
 #endif
 
 #if canImport(Darwin) && !canImport(FoundationNetworking)
-@_spi(WebSocket) import Alamofire
+@_spi(WebSocket) import ATAlamofire
 
 @available(macOS 10.15, iOS 13, tvOS 13, watchOS 6, *)
 final class WebSocketConcurrencyTests: BaseTestCase {

@@ -22,7 +22,7 @@
 //  THE SOFTWARE.
 //
 
-import Alamofire
+import ATAlamofire
 
 extension DataRequest {
     /// Adds a validator which executes a closure before calling `validate()`.

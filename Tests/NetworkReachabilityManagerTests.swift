@@ -24,7 +24,7 @@
 
 #if canImport(SystemConfiguration)
 
-@testable import Alamofire
+@testable import ATAlamofire
 import Foundation
 import SystemConfiguration
 import XCTest

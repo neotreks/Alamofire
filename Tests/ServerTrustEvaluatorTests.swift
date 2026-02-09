@@ -24,7 +24,7 @@
 
 #if canImport(Security)
 
-import Alamofire
+import ATAlamofire
 import Foundation
 @preconcurrency import Security
 import XCTest

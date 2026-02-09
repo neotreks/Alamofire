@@ -22,7 +22,7 @@
 //  THE SOFTWARE.
 //
 
-@testable import Alamofire
+@testable import ATAlamofire
 import Foundation
 import XCTest
 

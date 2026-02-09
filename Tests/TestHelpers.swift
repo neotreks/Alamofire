@@ -22,7 +22,7 @@
 //  THE SOFTWARE.
 //
 
-import Alamofire
+import ATAlamofire
 import Foundation
 
 extension String {

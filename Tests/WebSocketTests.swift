@@ -8,7 +8,7 @@
 
 #if canImport(Darwin) && !canImport(FoundationNetworking) // Only Apple platforms support URLSessionWebSocketTask.
 
-@_spi(WebSocket) import Alamofire
+@_spi(WebSocket) import ATAlamofire
 import Foundation
 import XCTest
 

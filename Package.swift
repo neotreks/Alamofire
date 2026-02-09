@@ -25,16 +25,16 @@
 
 import PackageDescription
 
-let package = Package(name: "Alamofire",
+let package = Package(name: "ATAlamofire",
                       platforms: [.macOS(.v10_13),
                                   .iOS(.v12),
                                   .tvOS(.v12),
                                   .watchOS(.v4)],
                       products: [
-                          .library(name: "Alamofire", targets: ["Alamofire"]),
-                          .library(name: "AlamofireDynamic", type: .dynamic, targets: ["Alamofire"])
+                          .library(name: "ATAlamofire", targets: ["ATAlamofire"]),
+                          .library(name: "ATAlamofireDynamic", type: .dynamic, targets: ["ATAlamofire"])
                       ],
-                      targets: [.target(name: "Alamofire",
+                      targets: [.target(name: "ATAlamofire",
                                         path: "Source",
                                         exclude: ["Info.plist"],
                                         resources: [.process("PrivacyInfo.xcprivacy")],
@@ -45,7 +45,7 @@ let package = Package(name: "Alamofire",
                                                                                             .tvOS,
                                                                                             .watchOS]))]),
                                 .testTarget(name: "AlamofireTests",
-                                            dependencies: ["Alamofire"],
+                                            dependencies: ["ATAlamofire"],
                                             path: "Tests",
                                             exclude: ["Info.plist", "Test Plans"],
                                             resources: [.process("Resources")])],
